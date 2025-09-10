@@ -1,0 +1,12 @@
+PRETTY_NAME="Astra Linux (Smolensk 1.6)"
+NAME="Astra Linux (Smolensk)"
+ID=astra
+ID_LIKE=debian
+ANSI_COLOR="1;31"
+HOME_URL="http://astralinux.ru"
+SUPPORT_URL="http://astralinux.ru/support"
+VARIANT_ID=smolensk
+VARIANT=Smolensk
+LOGO=astra
+VERSION_ID=1.6
+VERSION_CODENAME=smolensk
